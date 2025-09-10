@@ -1,0 +1,15 @@
+# project_structure.yaml
+hw1_lightning:
+  configs:
+    config.yaml: ""
+  src:
+    __init__.py: ""
+    train.py: ""
+    model.py: ""
+    datamodule.py: ""
+    utils:
+      __init__.py: ""
+      download.py: ""
+  requirements.txt: ""
+  Makefile: ""
+  make.bat: ""

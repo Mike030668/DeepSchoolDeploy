@@ -1,0 +1,31 @@
+
+pycache/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+Virtual env
+
+.venv/
+env/
+venv/
+
+Data / cache
+
+*.zip
+*.npy
+*.pt
+*.pth
+*.ckpt
+lightning_logs/
+.cache/
+~/.cache/
+
+VSCode
+.vscode/
+
+OS
+.DS_Store
+Thumbs.db

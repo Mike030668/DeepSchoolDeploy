@@ -1,0 +1,30 @@
+data:
+  dataset_url: https://www.dropbox.com/scl/fi/nrn0y41dsfwqsrssav2eo/Classification_data.zip?rlkey=oieytodt749yzyippc6384tge&dl=1
+  cache_dir: ~/.cache/deepschool_hw1
+  extract_dir: ${data.cache_dir}/Classification_data
+  image_size: 64
+  batch_size: 128
+  num_workers: 0
+  seed: 42
+  val_split: 0.2
+model:
+  lr: 0.01
+  weight_decay: 0.0
+  dropout: 0.5
+  step_lr:
+    step_size: 2
+    gamma: 0.98
+trainer:
+  max_epochs: 5
+  accelerator: auto
+  devices: 1
+  precision: 32
+  log_every_n_steps: 5
+  deterministic: true
+  gradient_clip_val: 0.5
+  overfit_batches: 0.0
+  default_root_dir: ./lightning_logs
+logging:
+  use_clearml: true
+  clearml_task_name: HW1-Lightning
+  clearml_project_name: DeepSchool

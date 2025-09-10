@@ -1,0 +1,16 @@
+torch>=2.2,<2.6
+torchvision>=0.17,<0.21
+lightning>=2.2,<3.0
+omegaconf>=2.3
+requests>=2.32
+tqdm>=4.66
+pillow>=10.1
+numpy>=1.26
+pyyaml>=6.0.2
+tensorboard>=2.16
+rich>=13.7
+# опционально для звёздочек:
+black>=24.3
+isort>=5.13
+flake8>=7.0
+# clearml>=1.15.3
