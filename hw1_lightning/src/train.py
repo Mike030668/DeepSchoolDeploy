@@ -57,6 +57,7 @@ def main() -> None:
         log_every_n_steps=cfg.trainer.log_every_n_steps,
         overfit_batches=cfg.trainer.overfit_batches,
         default_root_dir=cfg.trainer.default_root_dir,
+        enable_progress_bar=False,
         deterministic=cfg.trainer.get("deterministic", False),
         gradient_clip_val=cfg.trainer.get("gradient_clip_val", 0.0),
     )

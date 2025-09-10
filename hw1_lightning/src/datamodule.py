@@ -39,8 +39,8 @@ class ScenesDataModule(L.LightningDataModule):
         self.train_tf = transforms.Compose([
             transforms.Resize(self.cfg.image_size),
             transforms.CenterCrop(self.cfg.image_size),
-            transforms.RandomHorizontalFlip(),
-            transforms.ColorJitter(),
+            #transforms.RandomHorizontalFlip(),
+            #transforms.ColorJitter(),
             transforms.ToTensor(),
         ])
         self.test_tf = transforms.Compose([

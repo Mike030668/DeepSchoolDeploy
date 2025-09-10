@@ -2,7 +2,7 @@ data:
   dataset_url: https://www.dropbox.com/scl/fi/nrn0y41dsfwqsrssav2eo/Classification_data.zip?rlkey=oieytodt749yzyippc6384tge&dl=1
   cache_dir: ~/.cache/deepschool_hw1
   extract_dir: ${data.cache_dir}/Classification_data
-  image_size: 64
+  image_size: 48
   batch_size: 128
   num_workers: 0
   seed: 42
@@ -19,6 +19,8 @@ trainer:
   accelerator: auto
   devices: 1
   precision: 32
+  num_sanity_val_steps: 0
+  limit_train_batches: 0.25
   log_every_n_steps: 5
   deterministic: true
   gradient_clip_val: 0.5
